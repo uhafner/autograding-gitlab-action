@@ -45,6 +45,6 @@ class DiffParser {
             var fileName = diff.getNewPath();
             changedLinesByFile.put(fileName, changedLines);
         }
-        return changedLinesByFile;
+        return Map.copyOf(changedLinesByFile);
     }
 }
